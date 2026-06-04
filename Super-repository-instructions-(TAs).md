@@ -3,7 +3,7 @@
 This main `DL-Janelia-2026` repository is a "super repository", holding each individual exercise as a git submodule. It should not hold any files related to the exercises itself, but rather pointers to a specific version of an exercise repository. This allows us to keep track of previous editions of the course. This also means that you can freely change the individual exercise repositories (and even replace them completely), as no previous edition of the course will be affected.
 
 - **Exercise Repository**: `boot`, `intro_dl`, `intro_ml`, etc. Those are the repositories for the individual exercises.
-- **Super Repository**: `DL-MBL-2024`, ``AI-MBL-2024`, `etc. This is a collection of references to specific versions of the exercises used in that year.
+- **Super Repository**: `DL-MBL-2024`, `AI-MBL-2024`, etc. This is a collection of references to specific versions of the exercises used in that year.
 
 You can work on your specific exercise directly in the submodule (e.g., [this repository](https://github.com/dl-janelia/intro_dl) for the Intro to DL exercise). You don't even have to check out this super repository for that.
 
