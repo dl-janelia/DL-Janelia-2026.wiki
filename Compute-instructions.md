@@ -76,10 +76,10 @@ Open the command palette (command + shift + P on a Mac, ctrl+shift+P otherwise) 
 Click on `Configure SSH Hosts...` and choose the default option (for example `/Users/yourname/.ssh/config`). This should open a file for you to edit: add your machine to this file. Below is an example of how to do this. Here our fake machine has IP address `0.0.0.0` and username `S-tx`. Change the IP address to your server address, the user to your username, and the location of the `IdentityFile` to point towards the PEM file on your machine!
 
 ```
-Ho**st 0.0.0.0**
-	HostName 0.0.0.0
-	User S-tx
-	IdentityFile ~/.ssh/S-tx.pem  # Make sure your S-tx.pem is in the .ssh folder.
+Host 0.0.0.0
+HostName 0.0.0.0
+User S-tx
+IdentityFile ~/.ssh/S-tx.pem  # Make sure your S-tx.pem is in the .ssh folder.
 ```
 
 Make sure your pem key has reasonable permissions (`chmod 400 ~/.ssh/S-tx.pem` or edit properties to “read-only” on Windows).
