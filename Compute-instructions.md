@@ -147,13 +147,13 @@ ssh -i "path/to/my/key.pem" user@server
 Clone the course exercise repository on the remote machine’s terminal:
 
 ```bash
-git clone https://github.com/ai-mbl/AI-MBL-2025.git
+git clone https://github.com/dl-janelia/DL-Janelia-2026.git
 ```
 
 Initialize submodules:
 
 ```bash
-cd $HOME/AI-MBL-2025 # the cloned repo directory
+cd $HOME/DL-Janelia-2026 # the cloned repo directory
 git pull
 git submodule update --init
 ```
