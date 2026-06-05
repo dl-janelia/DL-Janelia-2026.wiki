@@ -64,7 +64,7 @@ searching for `Remote-SSH`, finding the one made by Microsoft and clicking on In
 
 This is how it should look like if you’ve installed the Remote-SSH extension correctly:
 
-<img width="1920" height="180" alt="image" src="https://github.com/user-attachments/assets/53a24aaf-1e58-4ad0-9678-7eea645af0c6" />
+<img width="1920" height="150" alt="image" src="https://github.com/user-attachments/assets/53a24aaf-1e58-4ad0-9678-7eea645af0c6" />
 
 
 ### Connecting to your machine
