@@ -92,8 +92,8 @@ In order to run the exercises, you will need to install two more extensions. Imp
 
 You’ll want to install these two extensions: 
 
-<img width="1920" height="180" alt="image" src="https://github.com/user-attachments/assets/f17838f8-e9f0-4321-8814-c65c3f46d6f0" />
-<img width="1920" height="180" alt="image" src="https://github.com/user-attachments/assets/c7a5f73b-f7f9-46ff-8967-36b4826cafbe" />
+<img width="1920" height="150" alt="image" src="https://github.com/user-attachments/assets/f17838f8-e9f0-4321-8814-c65c3f46d6f0" />
+<img width="1920" height="150" alt="image" src="https://github.com/user-attachments/assets/c7a5f73b-f7f9-46ff-8967-36b4826cafbe" />
 
 ### Disable Copilot
 
