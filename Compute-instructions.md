@@ -58,13 +58,13 @@ Install [VSCode](https://code.visualstudio.com/download)!
 
 Then, install the Remote-SSH extension by clicking on the symbol below in the left side-bar of your VS Code window: 
 
-<img alt="image" src="https://github.com/user-attachments/assets/10b4dcee-9ab7-4c29-9c00-ddfb62b11d28" />
+<img width="96" height="98" alt="image" src="https://github.com/user-attachments/assets/10b4dcee-9ab7-4c29-9c00-ddfb62b11d28" />
 
 searching for `Remote-SSH`, finding the one made by Microsoft and clicking on Install.
 
 This is how it should look like if you’ve installed the Remote-SSH extension correctly:
 
-<img width="1920" height="300" alt="image" src="https://github.com/user-attachments/assets/53a24aaf-1e58-4ad0-9678-7eea645af0c6" />
+<img width="1920" height="200" alt="image" src="https://github.com/user-attachments/assets/53a24aaf-1e58-4ad0-9678-7eea645af0c6" />
 
 
 ### Connecting to your machine
