@@ -161,7 +161,7 @@ git submodule update --init
 At the beginning of each exercise you will have to run
 
 ```bash
-cd $HOME/AI-MBL-2025 # or cd to wherever you cloned the repo to
+cd $HOME/DL-Janelia-2026 # or cd to wherever you cloned the repo to
 git pull
 git submodule update --init <path_of_current_exercise>
 ```
